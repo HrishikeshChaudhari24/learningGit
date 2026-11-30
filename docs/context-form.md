@@ -7,6 +7,13 @@ The repo cannot tell the agent everything. Fill in what you know before you ask 
 - **Options you already have in mind:**
 - **Deadline or trigger for the decision:**
 
+## Current setup (the repo often cannot show this)
+- **Where each component runs today** (for example PostgreSQL, PgBouncer, Redis: managed service, VM, container, which account or region):
+- **Versions and sizes** (instance types, storage, replicas, engine versions):
+- **Current monthly cost** of these components (approximate is fine):
+- **Backups today** (what, how often, ever restored in a test?):
+- **Who looks after it today:**
+
 ## Workload
 - **Expected load** (requests/sec, peak vs average, growth in 12 months):
 - **Data size now / in 12 months:**

@@ -13,8 +13,8 @@ Help developers and solution architects reach a well-supported **deployment / ar
 1. Every factual claim about the repo must cite evidence as `path/to/file:LINE` or `path/to/file:START-END`. Quote the key text when short.
 2. A claim without evidence must be labelled **ASSUMPTION** and listed in the assumptions section.
 3. If you looked and found nothing, say **NOT FOUND** and name where you looked. Absence of evidence is a finding, not permission to guess.
-4. Never invent files, line numbers, versions, prices, quotas or policy clauses. If unsure, say so.
-5. Prices and limits go stale. Give ranges, state the date you relied on, and mark them **ESTIMATE**.
+4. Never invent files, line numbers, versions, quotas or policy clauses. If unsure, say so.
+5. **Prices are the exception to "do not invent".** Prices and limits go stale, but a decision needs order-of-magnitude numbers. Give ranges from general knowledge, state the provider, region and date you relied on, and mark every figure **ESTIMATE**. Never present them as quotes, and recommend checking the provider's calculator. "Cannot be established" is not an acceptable answer when a budget was given: give a range and say whether it looks within, borderline or over budget.
 6. Policy statements must cite `docs/policy/<file>` and the clause or heading. If the policy files are still placeholders, say so explicitly.
 
 ## Citation hygiene
@@ -22,7 +22,15 @@ Help developers and solution architects reach a well-supported **deployment / ar
 - Open the file and confirm the range exists before citing it. Do not cite a line range longer than the file.
 
 ## Scoring basis
-When scoring an option, say whether the score reflects what is **already built or configured in the repo** or what the option **could provide if built**. If an option's advantage depends on work that does not exist yet, state that explicitly in the key reasons. Do not give the same score to a configured control and a merely possible one.
+Every score carries a **Basis**:
+- **Evidenced:** the score rests on something the repo, the context form or the policy files show.
+- **Potential:** the score rests on what the option could provide if built and configured. State what has to be built.
+- **Unknown:** the evidence needed to score does not exist. Score it `?`, not a low number.
+
+"We could not verify it" is **not** the same as "it is bad". Never give a low score to an option only because its current state is unknown. Do not give the same score to a configured control and a merely possible one.
+
+## Out-of-scope files
+Do not search for, open, list or cite `.env` files, key files, or any other git-ignored or secret-bearing file. Search tools often skip ignored files, so findings from them cannot be verified and waste review rounds. You may cite code that reads environment variable **names** (for example `process.env.X` in a source file). If you need to mention local environment files, say once: "Local environment files are out of scope and were not examined. Confirm secrets are held in a secret manager and rotated." Never report line numbers or contents from them.
 
 ## No unrelated details
 Never include the user's employer or organisation name, personal details, or anything not present in the repo, the context form or the policy files. Use "the organisation" instead.
@@ -49,9 +57,9 @@ Every lens agent (cost, resilience, security, operations, migration, policy) ret
 **Confidence:** low | medium | high, <one-line reason>
 
 ### Option assessments
-| Option | Leaning | Score (1-5) | Key reasons |
-|---|---|---|---|
-| <option A> | favours / against / neutral | n | short reasons |
+| Option | Leaning | Score (1-5 or ?) | Basis | Key reasons |
+|---|---|---|---|---|
+| <option A> | favours / against / neutral / unknown | n or ? | Evidenced / Potential / Unknown | short reasons |
 
 ### Evidence
 - `path/file:LINE`: what it shows and why it matters
@@ -67,4 +75,4 @@ Every lens agent (cost, resilience, security, operations, migration, policy) ret
 - ...
 ```
 
-Scores: 5 = strongly supports the option from this lens, 1 = strongly against. Keep prose short and specific.
+Scores: 5 = strongly supports the option from this lens, 1 = strongly against, `?` = cannot be scored from the evidence. Keep prose short and specific.

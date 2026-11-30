@@ -23,7 +23,8 @@ For each option:
 8. **Compliance requirements** named in the context form or policy: whether each is met, partly met, unmet or unknown for each option.
 
 ## Rules
-- Never output secret values. If you find a secret in the repo, report `file:LINE` and type only, and flag it as a finding.
+- Never output secret values. If you find a secret in a **tracked source or config file**, report `file:LINE` and type only, and flag it as a finding.
+- Do not search for or open `.env` files or other git-ignored files (see "Out-of-scope files" in the shared rules). If your only concern is that local environment files may hold secrets, say that once, without line numbers.
 - Provider capabilities are general knowledge. Mark them and say to confirm against current documentation. Separate what is **possible** from what is **configured in this repo**.
 - Do not recommend an option overall. Report how it scores on security.
 - Do not claim an option is "compliant". Say which stated requirements it appears to meet and what evidence a compliance team would still need.

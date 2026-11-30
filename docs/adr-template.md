@@ -37,12 +37,17 @@
 | | ALLOWED / CONDITIONAL / BLOCKED / NO POLICY FOUND | `docs/policy/...` | |
 
 ## 6. Comparison
-Scores: 5 = strongly supports the option, 1 = strongly against.
+Scores: 5 = strongly supports the option, 1 = strongly against, `?` = cannot be scored from the evidence (not the same as low). Each score has a basis: **E** = evidenced, **P** = potential if built, **U** = unknown. Scores are not added up.
 
 | Option | Cost | Resilience | Security | Operations | Migration |
 |---|---|---|---|---|---|
-| <Option A> | n | n | n | n | n |
-| <Option B> | n | n | n | n | n |
+| <Option A> | n (E) | n (P) | ? (U) | n (E) | n (E) |
+| <Option B> | n (E) | n (P) | ? (U) | n (E) | n (E) |
+
+### Cost estimate (ESTIMATE, not a quote)
+| Option | Monthly range | Assumptions | Against budget |
+|---|---|---|---|
+| <Option A> | $x-y | provider, region, date, sizing, HA, backups | within / borderline / over |
 
 ### Key reasons per lens
 - **Cost:** ...
@@ -55,12 +60,20 @@ Scores: 5 = strongly supports the option, 1 = strongly against.
 - <Lens X favours A while Lens Y favours B: the trade-off, and which fact would tip it.>
 
 ## 7. Recommendation
-**Recommended option:** <option> / **No clear recommendation yet**
+**Recommended option:** <option> / **Conditional recommendation** / **No clear recommendation yet**
 
 **Why:** <2-4 sentences>
 
+**If the answer depends on an unknown fact:**
+- If <case 1>: <recommendation and why>
+- If <case 2>: <recommendation and why>
+- Which case is more likely, and the one fact that decides it: <...>
+
 **What would change this answer:**
 - <fact or condition>
+
+**Next steps, in order (max 6):**
+1. <cheapest, most informative step first>
 
 ## 8. Consequences
 - **Benefits:** ...

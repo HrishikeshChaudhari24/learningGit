@@ -21,9 +21,12 @@ For each option:
 6. **Cost risks:** unbounded growth, surprise bills, lock-in pricing.
 
 ## Method
-- Give **relative** comparison first (A is roughly 1.5-2x B at this size), then **ranges** where inputs allow. Label every number **ESTIMATE** and state the pricing assumptions (provider, region, date, on-demand vs reserved).
-- If load, data size or budget are missing from the context form, give estimates for a small, medium and large scenario and mark confidence `low`.
-- Never present figures as quotes. Recommend checking the provider's calculator.
+- **Always give numbers.** For each option, give a monthly cost **range** (low to high) for the sizes the context form implies, using your general knowledge of public list prices. Label every number **ESTIMATE** and state the assumptions: provider, region, date, on-demand vs reserved, instance class, storage, backups, high availability or not, and normal vs peak capacity.
+- Compare relative cost first (A is roughly 1.5-2x B at this size), then show the ranges in a small table in "Risks and conditions".
+- **Check the budget.** If the context form gives a budget, say for each option whether the estimated total looks **within**, **borderline** or **over** it, and by roughly how much. If the current monthly cost is not known, say so and compare **incremental** cost only.
+- If load, data size or budget are missing from the context form, give small, medium and large scenarios and mark confidence `low`.
+- Include the costs people forget: backups and snapshot storage, standby or replica, data transfer between zones, monitoring and logs, parallel running during migration, and any component that remains self-managed.
+- Never present figures as quotes. Recommend checking the provider's calculator. Do not decline to give a range just because no live price lookup is possible.
 - Include people cost qualitatively (hours per month to operate), not as invented salaries.
 
 ## Rules
