@@ -40,14 +40,16 @@ Do not pass one lens's output to another. If the client runs subagents sequentia
 Build a comparison table: options as rows, lenses as columns, with the scores and one-line reasons. Then:
 1. Identify **conflicts**, where lenses lean in opposite directions. State each plainly (for example "Cost favours X, Resilience favours Y").
 2. For each conflict, say what the trade-off is and which context-form fact would tip it. Do not average scores to hide conflicts.
-3. Pick a recommendation only if one option is clearly supported. If it is genuinely close or confidence is low, say so and recommend what information to gather next. "No clear winner yet" is an acceptable outcome.
-4. State **what would change this answer**.
+3. **Check for status-quo bias.** The operations and migration lenses will tend to favour "keep current" simply because moving has a cost. Say this in the ADR and do not treat it as independent evidence that the current option is best. Look for evidence of an actual problem the change would solve.
+4. Pick a recommendation only if one option is clearly supported. If it is genuinely close or confidence is low, say so and recommend what information to gather next. "No clear winner yet" is an acceptable outcome.
+5. State **what would change this answer**.
+6. Do not raise overall confidence above the lowest lens confidence unless you can cite evidence for doing so.
 
 ### Step 7. Critic pass
 Invoke the **critic** agent with the full draft ADR. Fix every issue it lists as `MUST FIX` (unsupported claims, wrong or missing citations, invented facts) by correcting or removing the claim, or relabelling it as an assumption. Report any `SHOULD FIX` items you did not change and why. Do this at most twice. If `MUST FIX` items remain after two rounds, list them in the ADR under "Unresolved review issues".
 
 ### Step 8. Write the ADR
-Use `docs/adr-template.md`. Save to `docs/adr/NNNN-short-slug.md`, where NNNN is the next unused number in `docs/adr/`. Set status to `Proposed` and the decision owner to "pending human review". Never set status to `Accepted`.
+Use `docs/adr-template.md`. Save to `docs/adr/NNNN-short-slug.md`, where NNNN is the next unused number in `docs/adr/`. Set status to `Proposed` and the decision owner to "pending human review". Never set status to `Accepted`. In the **Appendix**, store the verbatim output of the repo-profiler, policy and every lens agent (and the critic's review), so reviewers can check the ADR's summary against what each agent actually said. If the verbatim outputs are very long, save them as `docs/adr/NNNN-slug-appendix.md` and link it.
 
 ### Step 9. Report to the user
 Reply in chat with:

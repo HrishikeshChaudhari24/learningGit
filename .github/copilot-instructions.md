@@ -17,6 +17,16 @@ Help developers and solution architects reach a well-supported **deployment / ar
 5. Prices and limits go stale. Give ranges, state the date you relied on, and mark them **ESTIMATE**.
 6. Policy statements must cite `docs/policy/<file>` and the clause or heading. If the policy files are still placeholders, say so explicitly.
 
+## Citation hygiene
+- Cite **physical** line numbers as reported by your read or search tool. If a file embeds its own line numbers in its text (some files do), cite the physical lines and say so in the finding.
+- Open the file and confirm the range exists before citing it. Do not cite a line range longer than the file.
+
+## Scoring basis
+When scoring an option, say whether the score reflects what is **already built or configured in the repo** or what the option **could provide if built**. If an option's advantage depends on work that does not exist yet, state that explicitly in the key reasons. Do not give the same score to a configured control and a merely possible one.
+
+## No unrelated details
+Never include the user's employer or organisation name, personal details, or anything not present in the repo, the context form or the policy files. Use "the organisation" instead.
+
 ## Confidence
 Every agent reports `confidence: low | medium | high` with a one-line reason. Use `low` when key inputs (traffic, budget, compliance needs, team skills) are missing from the context form.
 
