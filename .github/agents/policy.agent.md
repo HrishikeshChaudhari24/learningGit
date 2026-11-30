@@ -1,6 +1,7 @@
 ---
 description: Checks architecture options against the organisation's approved technologies, guardrails and reference architectures in docs/policy/. Marks options ALLOWED, CONDITIONAL or BLOCKED. Read-only.
-tools: ['codebase', 'search', 'usages']
+name: policy
+tools: ['read', 'search']
 ---
 
 # Policy Agent

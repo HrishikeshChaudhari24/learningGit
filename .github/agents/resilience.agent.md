@@ -1,6 +1,7 @@
 ---
 description: Resilience and availability lens for architecture decisions. Assesses failure modes, availability, backup, recovery and scaling for each option, grounded in the repo fact sheet. Read-only.
-tools: ['codebase', 'search', 'usages']
+name: resilience
+tools: ['read', 'search']
 ---
 
 # Resilience Lens

@@ -1,6 +1,7 @@
 ---
 description: Builds a factual profile of how this repository is built and deployed (infrastructure, data stores, runtime, CI/CD). Used first by the architecture orchestrator. Read-only.
-tools: ['codebase', 'search', 'usages']
+name: repo-profiler
+tools: ['read', 'search']
 ---
 
 # Repo Profiler

@@ -1,6 +1,7 @@
 ---
 description: Cost lens for architecture decisions. Estimates and compares the run cost, hidden costs and cost risks of each option, grounded in the repo fact sheet. Read-only.
-tools: ['codebase', 'search', 'usages']
+name: cost
+tools: ['read', 'search']
 ---
 
 # Cost Lens

@@ -1,6 +1,7 @@
 ---
 description: Security and compliance lens for architecture decisions. Assesses the deployment security posture of each option (access, encryption, network exposure, auditability, data classification) using the repo fact sheet. Read-only.
-tools: ['codebase', 'search', 'usages']
+name: security
+tools: ['read', 'search']
 ---
 
 # Security and Compliance Lens

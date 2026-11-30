@@ -1,6 +1,7 @@
 ---
 description: Operations lens for architecture decisions. Assesses the day-to-day run burden of each option (patching, monitoring, on-call, skills, tooling) given the team and the repo fact sheet. Read-only.
-tools: ['codebase', 'search', 'usages']
+name: operations
+tools: ['read', 'search']
 ---
 
 # Operations Lens

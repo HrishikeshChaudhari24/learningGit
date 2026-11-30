@@ -1,6 +1,7 @@
 ---
 description: Reviews a draft Architecture Decision Record for unsupported claims, wrong citations, invented facts, hidden conflicts and overconfidence. Re-opens the cited files to check them. Read-only.
-tools: ['codebase', 'search', 'usages']
+name: critic
+tools: ['read', 'search']
 ---
 
 # Critic

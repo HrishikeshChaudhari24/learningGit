@@ -1,6 +1,7 @@
 ---
 description: Migration lens for architecture decisions. Assesses the effort, risk, downtime and reversibility of moving from the current setup to each option, using the repo fact sheet. Read-only.
-tools: ['codebase', 'search', 'usages']
+name: migration
+tools: ['read', 'search']
 ---
 
 # Migration Lens

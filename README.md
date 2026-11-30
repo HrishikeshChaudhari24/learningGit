@@ -43,7 +43,7 @@ Every claim must cite `file:LINE` or be labelled an ASSUMPTION. Missing informat
 ## Setup
 
 1. **Replace the placeholder policy files** in `docs/policy/` with your organisation's real policy. Until then every ADR is flagged "Policy source: PLACEHOLDER (not authoritative)".
-2. **Check the `tools:` lists** in the front matter of each agent file against your Copilot client. Tool names and agent-file fields differ between VS Code, GitHub.com and the Copilot CLI and change between versions. The files use `codebase`, `search`, `usages`, `editFiles` and `runSubagent`; rename or remove entries your client does not recognise.
+2. **VS Code settings.** The agent files use the Copilot harness tool aliases per the [VS Code custom agent reference](https://code.visualstudio.com/docs/agents/reference/custom-agent-file-reference): `read`, `search`, `edit` and `agent`. The orchestrator lists its subagents in `agents:` (names are case-sensitive and must match each file's `name:`) and needs the `agent` tool. Some VS Code releases also required the setting `chat.customAgentInSubagent.enabled` to let custom agents run as subagents. If a tool name is not recognised in your version, VS Code shows it in the Tools picker; adjust the `tools:` lists. Tool names and fields change between releases, so recheck after upgrades. GitHub.com and the Copilot CLI use a separate schema.
 3. **Confirm with your organisation** that custom agents (and subagents) are enabled for Copilot and that the repo content may be used with it.
 4. To use the agents in **other repositories**, copy `.github/agents/`, `.github/copilot-instructions.md` and `docs/` into them, or host them at organisation level if your Copilot plan supports organisation-wide agents.
 

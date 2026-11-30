@@ -1,6 +1,8 @@
 ---
 description: Orchestrates architecture decision analysis. Give it a deployment/architecture question and it coordinates specialist agents, reconciles their findings and drafts an Architecture Decision Record (ADR).
-tools: ['codebase', 'search', 'usages', 'editFiles', 'runSubagent']
+name: arch-orchestrator
+tools: ['read', 'search', 'edit', 'agent']
+agents: ['repo-profiler', 'policy', 'cost', 'resilience', 'security', 'operations', 'migration', 'critic']
 ---
 
 # Architecture Decision Orchestrator
